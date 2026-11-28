@@ -11,4 +11,11 @@ class PowerLevelConfigTest {
         PowerLevelConfig config = new PowerLevelConfig();
         assertEquals(12, config.getEnchantmentPower("minecraft:not_a_real_enchantment", 3));
     }
+
+    @Test
+    void mendingBookMatchesSharpnessFive() {
+        PowerLevelConfig config = new PowerLevelConfig();
+        assertEquals(70, config.getEnchantmentPower("minecraft:mending", 1));
+        assertEquals(70, config.getEnchantmentPower("minecraft:sharpness", 5));
+    }
 }

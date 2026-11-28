@@ -139,11 +139,12 @@ Enchantments add power per level. Higher values mean the enchantment contributes
 
 | Enchantment | Power per level |
 |-------------|-----------------|
+| Mending | 70 |
 | Sharpness, Power, Fortune, Protection | 14 |
 | Smite, Bane of Arthropods, Breach, Density, Impaling, Silk Touch | 12 |
 | Efficiency, Looting | 10 |
 | Unbreaking, Fire Aspect, Sweeping Edge, Flame, Punch, and most armor/utility enchants | 8 |
-| Knockback, Aqua Affinity, Channeling, Wind Burst, Mending, Infinity, Curses, Soul Speed, Swift Sneak | 4 |
+| Knockback, Aqua Affinity, Channeling, Wind Burst, Infinity, Curses, Soul Speed, Swift Sneak | 4 |
 
 ---
 

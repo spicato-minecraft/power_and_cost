@@ -159,7 +159,7 @@ public final class PowerLevelConfig {
         putEnchant("minecraft:multishot", 8);
         putEnchant("minecraft:lunge", 8);
         putEnchant("minecraft:wind_burst", 4);
-        putEnchant("minecraft:mending", 4);
+        putEnchant("minecraft:mending", 70);
         putEnchant("minecraft:infinity", 4);
         putEnchant("minecraft:binding_curse", 4);
         putEnchant("minecraft:vanishing_curse", 4);
