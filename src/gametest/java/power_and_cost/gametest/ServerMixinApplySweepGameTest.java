@@ -10,7 +10,8 @@ public class ServerMixinApplySweepGameTest {
 
     private static final String[] TARGETS = {
             "net.minecraft.world.inventory.AnvilMenu",
-            "net.minecraft.world.inventory.EnchantmentMenu"
+            "net.minecraft.world.inventory.EnchantmentMenu",
+            "net.minecraft.world.inventory.GrindstoneMenu"
     };
 
     @GameTest(maxTicks = 20)

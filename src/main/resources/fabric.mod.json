@@ -3,7 +3,7 @@
 	"id": "power_and_cost",
 	"version": "${version}",
 	"name": "Power and Cost",
-	"description": "Power-level-based anvil economy: material and enchantment power values drive repair durability and enchant/combine costs via sigmoid curves.",
+	"description": "Power-level-based anvil economy, plus grindstone disenchant payouts in whole experience levels from enchantment power.",
 	"authors": [
 		"Me!"
 	],
