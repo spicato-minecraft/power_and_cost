@@ -6,7 +6,9 @@
 		"AbstractContainerMenuAccess",
 		"AnvilMenuMixin",
 		"EnchantmentMenuMixin",
-		"EnchantmentMenuAccess"
+		"EnchantmentMenuAccess",
+		"GrindstoneMenuAccess",
+		"GrindstoneResultSlotMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
